@@ -7,7 +7,7 @@
 </head>
 <body>
     <h2>Recuperar senha</h2>
-    <form action="processa_recuperacao.php">
+    <form action="processa_recuperacao.php" method="POST">
         <label>Email Cadastrado:</label><br>
         <input type="email" name="email" require> <br><br>
         <button type="submit">Recuperar</button>
